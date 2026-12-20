@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       posthog-js:
-        specifier: 1.458.7
-        version: 1.458.7
+        specifier: 1.465.1
+        version: 1.465.1
     devDependencies:
       '@types/node':
         specifier: 24.19.5
@@ -21,14 +21,14 @@ importers:
 
 packages:
 
-  '@posthog/browser-common@0.16.4':
-    resolution: {integrity: sha512-XmaiMUa85PZ88P+l65oWxJKF7TTmJBgS7/+u7hlWopvhoN15UxrCZ1zlFAJxKQ3CfLHLm7f6OALOJj/GuiRlfw==}
+  '@posthog/browser-common@0.16.11':
+    resolution: {integrity: sha512-ScP7CelsALFRkLoHtiYLfEFM91EY86SMnb1LzqY5hzEfC35M1zFW6Lxo8CoGUPK8QzX8ZIEN9OUV54ydS/lsTw==}
 
-  '@posthog/core@1.73.0':
-    resolution: {integrity: sha512-6yTdmJndp9E5xWzjOeuLErAFlxvEdQQGwgnmXcZKx/lAwrULKVYNLYGmVtYU1oaCQystfnP92lUdxHDANlQc0A==}
+  '@posthog/core@1.73.6':
+    resolution: {integrity: sha512-GFyJdVwoit9nQ++AAejDMfYBn8bBP3ad1rOtsIGZCFwJaAZeJ1ZF19LOALkTd1W9etytlu5UT9NvT/5gvWW9vw==}
 
-  '@posthog/types@1.428.2':
-    resolution: {integrity: sha512-Kq5nLcQ6BZIaDms7hvKYBePVopuCaivYCVu0OWxjRetjav0jjoiYGLMJkRYd5rNDnmYhEoeQ3GWdVdK9z3u0pw==}
+  '@posthog/types@1.430.0':
+    resolution: {integrity: sha512-qnEzeKaUSdwsgobeEjyJM9GAQJfSWodzpA8B4aQj8ND39yoyAS2l2ciSp2GLIecuz4P92OUM+4l8XQQAxglt2g==}
 
   '@types/node@24.19.5':
     resolution: {integrity: sha512-ec/rFZqAUZi/EC7ULlCz+5PA1LhVyJRuKosNWxIwxqmTBl2s3HrNfHePxJboPKzzjPl4POoSp1b0bSyrjz2sRQ==}
@@ -165,8 +165,8 @@ packages:
   fflate@0.4.9:
     resolution: {integrity: sha512-zdxgIEddhfsyCaWpJ2SdXEP8ZMrKJ6+5jl4OupODcywU0IhRk6gdXuVGcPICyfx2H97hVK7xmJtRLPjkxAX8Vw==}
 
-  posthog-js@1.458.7:
-    resolution: {integrity: sha512-DWuNoduaetUJlI20nRwXnb+qGrS/zVHDGBt74PO5JSaW4GWbMLDsu3VS+87OBOuVbfK8i7wZoBEHX6EOhk6g1A==}
+  posthog-js@1.465.1:
+    resolution: {integrity: sha512-D3GphFyGqAuhof50yql2AgFdKsJvlD/EuthXb4ClEN4WemN64wOqdcBxiAnCL0dK4pHkJUInXyS8lKH9XJTyNw==}
     peerDependencies:
       '@types/react': '>=16.8.0'
       react: '>=16.8.0'
@@ -184,9 +184,6 @@ packages:
       preact-render-to-string:
         optional: true
 
-  query-selector-shadow-dom@1.0.1:
-    resolution: {integrity: sha512-lT5yCqEBgfoMYpf3F2xQRK7zEr1rhIIZuceDK6+xRkJQ4NMbHTwXqk4NkwDwQMNqXgG9r9fyHnzwNVs6zV5KRw==}
-
   typescript@7.0.2:
     resolution: {integrity: sha512-8FYau96o3NKOhbjKi/qNvG/W5jhzxkbdm5sj9AbZ/5T5sWqn3hJgLfGx27sRKZWTvyzCP8dLRBTf5tBTSRVUNA==}
     engines: {node: '>=16.20.0'}
@@ -203,21 +200,21 @@ packages:
 
 snapshots:
 
-  '@posthog/browser-common@0.16.4':
+  '@posthog/browser-common@0.16.11':
     dependencies:
-      '@posthog/core': 1.73.0
-      '@posthog/types': 1.428.2
+      '@posthog/core': 1.73.6
+      '@posthog/types': 1.430.0
       dompurify: 3.5.1
       fflate: 0.4.9
       preact: 10.29.8
     transitivePeerDependencies:
       - preact-render-to-string
 
-  '@posthog/core@1.73.0':
+  '@posthog/core@1.73.6':
     dependencies:
-      '@posthog/types': 1.428.2
+      '@posthog/types': 1.430.0
 
-  '@posthog/types@1.428.2': {}
+  '@posthog/types@1.430.0': {}
 
   '@types/node@24.19.5':
     dependencies:
@@ -294,24 +291,21 @@ snapshots:
 
   fflate@0.4.9: {}
 
-  posthog-js@1.458.7:
+  posthog-js@1.465.1:
     dependencies:
-      '@posthog/browser-common': 0.16.4
-      '@posthog/core': 1.73.0
-      '@posthog/types': 1.428.2
+      '@posthog/browser-common': 0.16.11
+      '@posthog/core': 1.73.6
+      '@posthog/types': 1.430.0
       core-js: 3.51.0
       dompurify: 3.5.1
       fflate: 0.4.9
       preact: 10.29.8
-      query-selector-shadow-dom: 1.0.1
       web-vitals: 6.2.3
       web-vitals-soft-navs: web-vitals@6.2.1
     transitivePeerDependencies:
       - preact-render-to-string
 
   preact@10.29.8: {}
-
-  query-selector-shadow-dom@1.0.1: {}
 
   typescript@7.0.2:
     optionalDependencies:
